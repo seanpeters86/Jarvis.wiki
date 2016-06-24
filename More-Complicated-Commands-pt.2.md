@@ -1,1 +1,1 @@
-Alright so now that I've explained basic parsing 
+Alright so now that I've explained basic parsing we can get into something a bit more complicated.
